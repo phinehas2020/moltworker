@@ -439,3 +439,7 @@ OpenClaw in Cloudflare Sandbox uses multiple authentication layers:
 - [OpenClaw Docs](https://docs.openclaw.ai/)
 - [Cloudflare Sandbox Docs](https://developers.cloudflare.com/sandbox/)
 - [Cloudflare Access Docs](https://developers.cloudflare.com/cloudflare-one/policies/access/)
+
+## License
+
+The [upstream Cloudflare snapshot](https://github.com/cloudflare/moltworker/blob/7b0ba7811b7558fdc158cb53cd0a0e4327e9a429/package.json) used by this fork declares MIT in its package metadata. Original contributions by Phinehas Adams to this fork are licensed under [MITNC-1.0](LICENSE-MITNC). Third-party material retains its existing license terms.

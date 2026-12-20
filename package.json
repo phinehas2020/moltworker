@@ -37,7 +37,7 @@
     "wrangler": "^4.50.0"
   },
   "author": "",
-  "license": "MIT",
+  "license": "SEE LICENSE IN README.md",
   "cloudflare": {
     "bindings": {
       "ANTHROPIC_API_KEY": {
